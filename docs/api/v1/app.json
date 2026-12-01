@@ -1,12 +1,15 @@
 {
   "name": "Lịch Vạn Niên",
   "package": "com.lighton.calendar",
-  "version": "1.0.0",
+  "version": "1.0.8",
   "force_update": false,
-  "release_notes": "",
+  "release_notes": {
+    "vi": "Cải thiện widget, nhắc sự kiện và ổn định thông báo.",
+    "en": "Improved widgets, event reminders, and notification stability."
+  },
   "store_urls": {
     "android": "https://play.google.com/store/apps/details?id=com.lighton.calendar",
-    "ios": null
+    "ios": "https://apps.apple.com/app/id6823255642"
   },
   "support_email": "lighton.alan@gmail.com",
   "support_url": "https://lightonalan.github.io/support/",
