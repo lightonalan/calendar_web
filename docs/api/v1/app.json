@@ -1,11 +1,11 @@
 {
   "name": "Lịch Vạn Niên",
   "package": "com.lighton.calendar",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "force_update": false,
   "release_notes": {
-    "vi": "Cải thiện widget, nhắc sự kiện và ổn định thông báo.",
-    "en": "Improved widgets, event reminders, and notification stability."
+    "vi": "Chỉnh sửa Lịch sự kiện",
+    "en": "Updated Event Calendar"
   },
   "store_urls": {
     "android": "https://play.google.com/store/apps/details?id=com.lighton.calendar",
