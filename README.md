@@ -50,9 +50,9 @@ google.com, pub-9029191201631183, DIRECT, f08c47fec0942fa0
 
 | URL | Vai trò |
 |-----|---------|
-| https://lightonalan.github.io/calendar_web/ | Marketing / developer website trên store |
-| https://lightonalan.github.io/calendar_web/app-ads.txt | File trên project site |
-| https://lightonalan.github.io/app-ads.txt | **AdMob crawl** (luôn lấy root của host, bỏ path `/calendar_web`) |
+| https://lightonalan.github.io/ | Marketing / developer website trên store |
+| https://lightonalan.github.io/calendar_web/ | Mirror của site marketing |
+| https://lightonalan.github.io/app-ads.txt | **AdMob crawl** (luôn lấy root của host) |
 
 Không dùng `github.com/.../app-ads.txt` — đó là trang repo, không phải site publish.
 
