@@ -113,6 +113,7 @@ table{table-layout:auto}
 @media(max-width:680px){table.hol{font-size:13px}table.hol th,table.hol td{padding:7px 6px}}
 
 .crumb{font-size:14px;color:#5b6b7b;margin:0 0 10px}.crumb a{font-weight:600}.meta time{white-space:nowrap}
+article ul{padding-left:1.2rem}article li{margin:6px 0}article code{font-size:.95em}
 
 .ctaq{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:#eefaf7;border:1px solid #c4e6dd;border-radius:14px;padding:12px 14px;margin:14px 0}
 .ctaq span{flex:1 1 220px;font-weight:600;font-size:16px}
