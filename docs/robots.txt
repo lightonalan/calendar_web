@@ -3,3 +3,5 @@ Allow: /
 
 User-agent: Google-adstxt
 Allow: /
+
+Sitemap: https://lightonalan.github.io/calendar_web/sitemap.xml

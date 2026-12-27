@@ -1,111 +1,159 @@
-<% content_for :title, "Lịch Âm — Lịch vạn niên, văn khấn & sự kiện" %>
+<% content_for :title, "Lịch âm dương hôm nay, lịch âm 2027 – Lịch cho người Việt" %>
+<% content_for :description, "Lịch âm dương hôm nay và lịch âm 2027: xem ngày âm, đổi lịch âm sang dương, lịch nghỉ Tết 2027, Tết Đinh Mùi. App Lịch cho người Việt trên iPhone và Android." %>
 
-<section class="relative overflow-hidden bg-gradient-to-b from-amber-50 via-white to-stone-50 pt-28">
-  <div class="pointer-events-none absolute -right-20 top-10 h-72 w-72 rounded-full bg-amber-200/40 blur-3xl"></div>
-  <div class="pointer-events-none absolute -left-16 bottom-0 h-64 w-64 rounded-full bg-red-200/30 blur-3xl"></div>
-
-  <div class="mx-auto grid max-w-6xl items-center gap-12 px-5 py-16 md:grid-cols-2 md:py-24">
-    <div>
-      <p class="inline-flex rounded-full bg-amber-100 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-amber-800">
-        Ứng dụng lịch cho người Việt
-      </p>
-      <h1 class="mt-5 text-4xl font-bold leading-tight text-stone-900 md:text-5xl">
-        Lịch Âm — ngày tốt, giờ đẹp, văn khấn trong tầm tay
-      </h1>
-      <p class="mt-5 text-lg leading-relaxed text-stone-600">
-        Tra cứu lịch âm dương, giờ hoàng đạo, xem quẻ, quản lý sự kiện và hồ sơ khấn — gọn nhẹ, dễ dùng mỗi ngày.
-      </p>
-
-      <div id="download" class="mt-8 flex flex-wrap gap-4">
-        <a href="https://play.google.com/store/apps/details?id=com.lighton.calendar"
-           target="_blank" rel="noopener"
-           class="inline-flex items-center gap-3 rounded-2xl bg-stone-900 px-6 py-3 text-white shadow-lg hover:bg-stone-800 transition">
-          <span class="text-2xl">▶</span>
-          <span>
-            <span class="block text-xs opacity-80">Tải trên</span>
-            <span class="block font-semibold">Google Play</span>
-          </span>
-        </a>
-        <span class="inline-flex items-center gap-3 rounded-2xl border border-stone-200 bg-white px-6 py-3 text-stone-400">
-          <span class="text-2xl"></span>
-          <span>
-            <span class="block text-xs">Sắp có trên</span>
-            <span class="block font-semibold">App Store</span>
-          </span>
-        </span>
-      </div>
-    </div>
-
-    <div class="relative mx-auto w-full max-w-sm">
-      <div class="rounded-[2rem] border border-amber-100 bg-white p-6 shadow-2xl shadow-amber-100/50">
-        <div class="rounded-3xl bg-gradient-to-br from-red-700 via-amber-600 to-amber-400 p-6 text-white">
-          <p class="text-sm opacity-90">Hôm nay</p>
-          <p class="mt-2 text-3xl font-bold">Mùng 3 · Tháng 6</p>
-          <p class="mt-1 text-sm opacity-90">Giáp Thìn · Ngày tốt</p>
-          <div class="mt-6 grid grid-cols-2 gap-3 text-sm">
-            <div class="rounded-xl bg-white/15 p-3 backdrop-blur">
-              <p class="opacity-80">Giờ hoàng đạo</p>
-              <p class="font-semibold">7h – 9h</p>
-            </div>
-            <div class="rounded-xl bg-white/15 p-3 backdrop-blur">
-              <p class="opacity-80">Tuổi xung</p>
-              <p class="font-semibold">Tuất</p>
-            </div>
-          </div>
-        </div>
-        <div class="mt-4 space-y-3">
-          <div class="flex items-center gap-3 rounded-xl bg-stone-50 p-3">
-            <span class="text-xl">📅</span>
-            <div>
-              <p class="font-medium">Sự kiện & nhắc nhở</p>
-              <p class="text-xs text-stone-500">Giỗ, lễ, sinh nhật</p>
-            </div>
-          </div>
-          <div class="flex items-center gap-3 rounded-xl bg-stone-50 p-3">
-            <span class="text-xl">🙏</span>
-            <div>
-              <p class="font-medium">Văn khấn truyền thống</p>
-              <p class="text-xs text-stone-500">Tra cứu nhanh theo dịp</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="features" class="mx-auto max-w-6xl px-5 py-20">
-  <div class="text-center">
-    <h2 class="text-3xl font-bold text-stone-900">Tính năng nổi bật</h2>
-    <p class="mx-auto mt-3 max-w-2xl text-stone-600">Mọi thứ bạn cần cho một ngày làm việc và sinh hoạt theo lịch truyền thống.</p>
-  </div>
-
-  <div class="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-    <% [
-      ["📆", "Lịch âm dương", "Xem ngày âm, can chi, tiết khí và thông tin ngày chi tiết."],
-      ["✨", "Giờ hoàng đạo", "Biết giờ tốt trong ngày để sắp xếp việc quan trọng."],
-      ["🔮", "Xem quẻ", "Gợi ý quẻ theo ngày — tham khảo nhanh, tiện lợi."],
-      ["🙏", "Văn khấn", "Kho văn khấn truyền thống được phân loại theo dịp."],
-      ["📋", "Hồ sơ khấn", "Lưu thông tin gia đình, ngày giỗ và lễ quan trọng."],
-      ["🔔", "Nhắc sự kiện", "Không bỏ lỡ ngày giỗ, lễ Tết hay sự kiện cá nhân."]
-    ].each do |icon, title, desc| %>
-      <article class="rounded-2xl border border-stone-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
-        <div class="text-3xl"><%= icon %></div>
-        <h3 class="mt-4 text-lg font-semibold text-stone-900"><%= title %></h3>
-        <p class="mt-2 text-sm leading-relaxed text-stone-600"><%= desc %></p>
-      </article>
+<header class="top">
+  <div class="wrap nav">
+    <%= link_to root_path, class: "brand" do %>
+      <img src="/img/icon.jpg" alt="Lịch cho người Việt" width="180" height="180">
+      <b>Lịch cho người Việt</b>
     <% end %>
   </div>
-</section>
+</header>
 
-<section class="bg-gradient-to-r from-amber-700 to-red-700 py-16 text-white">
-  <div class="mx-auto max-w-4xl px-5 text-center">
-    <h2 class="text-3xl font-bold">Bắt đầu miễn phí hôm nay</h2>
-    <p class="mt-4 text-amber-100">Tải Lịch Âm và đồng bộ lịch âm dương trên điện thoại của bạn.</p>
-    <a href="https://play.google.com/store/apps/details?id=com.lighton.calendar"
-       target="_blank" rel="noopener"
-       class="mt-8 inline-block rounded-full bg-white px-8 py-3 font-semibold text-amber-800 shadow-lg hover:bg-amber-50 transition">
-      Tải trên Google Play
-    </a>
+<section class="top">
+  <i class="lan l1" aria-hidden="true"></i>
+  <i class="lan l2" aria-hidden="true"></i>
+  <div class="wrap hero">
+    <div>
+      <h1>Lịch âm dương dành cho người Việt</h1>
+      <p>Xem ngày âm, nhắc việc theo âm lịch, tra văn khấn và tử vi. Mở app là thấy ngay hôm nay là ngày mấy âm.</p>
+      <div class="cbtns" id="download">
+        <a class="btn" href="https://apps.apple.com/app/id6823255642" target="_blank" rel="noopener">Tải trên App Store</a>
+        <a class="btn gp" href="https://play.google.com/store/apps/details?id=com.lighton.calendar" target="_blank" rel="noopener">Tải trên Google Play</a>
+      </div>
+    </div>
+    <img class="shot" src="/img/01-lich-am-duong.jpg" alt="Màn hình lịch âm dương" width="290">
   </div>
 </section>
+
+<main class="wrap">
+  <section class="sec">
+    <div class="todaybox" id="todaybox" style="display:none"></div>
+    <h2>Lịch âm dương 2027 cho người Việt</h2>
+    <p>Ứng dụng giúp bạn <b>xem lịch âm hôm nay</b>, <b>đổi ngày âm sang dương</b> và ngược lại, biết <b>việc nên làm và việc nên kiêng</b> trong ngày. Bạn cũng có thể <b>đặt nhắc sinh nhật theo âm lịch</b> (lặp lại hằng năm), xem <b>văn khấn theo từng dịp</b> như mùng 1, ngày Rằm, 23 tháng Chạp và <b>thay tên của bạn vào bài khấn</b> và xem <b>tử vi</b> theo ngày sinh.</p>
+  </section>
+
+  <section class="sec" id="features">
+    <h2>App làm được gì?</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="/img/01-lich-am-duong.jpg" alt="Lịch âm dương" width="560" height="1216" loading="lazy">
+        <div>
+          <h3>Lịch âm dương</h3>
+          <p>Xem ngày âm và ngày dương trong một màn hình, kèm việc nên làm và việc nên kiêng.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="/img/02-nhac-ngay-gio.jpg" alt="Nhắc ngày quan trọng" width="560" height="1216" loading="lazy">
+        <div>
+          <h3>Nhắc ngày quan trọng</h3>
+          <p>Đặt nhắc theo ngày âm hoặc dương, lặp lại hằng năm, báo trước từ 1 ngày đến 1 tuần.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="/img/03-van-khan.jpg" alt="Văn khấn" width="560" height="1216" loading="lazy">
+        <div>
+          <h3>Văn khấn</h3>
+          <p>Văn khấn hiện theo từng dịp, và bạn thay được tên của mình vào ngay trong bài khấn.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="/img/04-tu-vi.jpg" alt="Tử vi" width="560" height="1216" loading="lazy">
+        <div>
+          <h3>Tử vi</h3>
+          <p>Nhập ngày sinh để xem tử vi theo ngày, gọn gàng và dễ hiểu ngay trên điện thoại.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Câu hỏi thường gặp</h2>
+    <details>
+      <summary>Lịch cho người Việt là app gì?</summary>
+      <p>Là ứng dụng lịch âm dương: xem ngày âm hôm nay, việc nên làm và nên kiêng, đặt nhắc sự kiện theo âm lịch, tra văn khấn và xem tử vi theo ngày sinh.</p>
+    </details>
+    <details>
+      <summary>App có dùng được trên cả iPhone và Android không?</summary>
+      <p>Có. App có trên App Store (iPhone) và Google Play (Android).</p>
+    </details>
+    <details>
+      <summary>Tải app có mất phí không?</summary>
+      <p>Tải miễn phí trên App Store và Google Play. App có quảng cáo và có mua trong ứng dụng.</p>
+    </details>
+    <details>
+      <summary>Làm sao đặt nhắc sinh nhật hoặc ngày quan trọng theo âm lịch?</summary>
+      <p>Vào mục Sự kiện, bấm dấu cộng, nhập tên sự kiện, chọn ngày theo Âm lịch, bật "Lặp lại hằng năm", chọn giờ và thời gian báo trước (đúng ngày, 1 ngày, 2 ngày, 3 ngày hoặc 1 tuần) rồi lưu. Bạn cũng có thể thêm sự kiện vào lịch của điện thoại.</p>
+    </details>
+    <details>
+      <summary>App có văn khấn không?</summary>
+      <p>Có. Văn khấn được hiện theo từng dịp (mùng 1, Rằm, Tết Nguyên Tiêu...), và bạn có thể thay tên của mình vào ngay trong bài khấn. Bạn cũng tìm nhanh được bằng ô tìm kiếm theo tên bài.</p>
+    </details>
+    <details>
+      <summary>Xem tử vi trong app như thế nào?</summary>
+      <p>Vào mục Tử vi, nhập ngày sinh và ngày muốn xem rồi bấm Xem Tử Vi.</p>
+    </details>
+  </section>
+
+  <section class="sec">
+    <h2>Bài viết hữu ích</h2>
+    <div class="list">
+      <a href="/mong-1-tet-2027-la-thu-may.html"><b>Mồng 1 Tết 2027 là thứ mấy?</b><span>Mồng 1 đến mồng 10 Tết, ngày dương lịch từng ngày</span></a>
+      <a href="/tet-2027-co-ngay-30-khong.html"><b>Tết 2027 có ngày 30 không? Giao thừa là ngày nào</b><span>Năm nay tháng Chạp chỉ có 29 ngày</span></a>
+      <a href="/doi-lich-am-sang-duong.html"><b>Đổi lịch âm sang dương, dương sang âm</b><span>Công cụ tra ngày, hỗ trợ 2026–2028</span></a>
+      <a href="/ram-thang-chap-23-thang-chap-2026.html"><b>Rằm tháng Chạp và 23 tháng Chạp là ngày nào</b><span>Các mốc trước Tết Đinh Mùi</span></a>
+      <a href="/lich-nghi-le-2027.html"><b>Lịch nghỉ lễ 2027: Tết, Giỗ Tổ, 30/4, Quốc khánh</b><span>Tất cả ngày nghỉ lễ trong năm, dịp nào đã chốt</span></a>
+      <a href="/tet-dinh-mui-2027.html"><b>Tết Đinh Mùi 2027: mùng 1 Tết, giao thừa, lịch nghỉ</b><span>Tất cả mốc ngày Tết Đinh Mùi trong một trang</span></a>
+      <a href="/lich-nghi-tet-2027.html"><b>Lịch nghỉ Tết Âm lịch 2027: dự kiến hay đã chốt?</b><span>Đã chốt: nghỉ 7 ngày từ 4/2 đến hết 10/2/2027</span></a>
+      <a href="/lich-am-2027.html"><b>Lịch âm 2027 (Đinh Mùi): mùng 1, Rằm, ngày lễ cả năm</b><span>Mùng 1 và Rằm từng tháng âm lịch, các ngày lễ trong năm</span></a>
+      <a href="/tet-2027-tung-ngay.html"><b>Tết Đinh Mùi 2027 là ngày nào? 23 Chạp, giao thừa, mùng 1</b><span>Bảng đổi ngày âm sang dương từ tháng Chạp đến mùng 6 Tết</span></a>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="cta">
+      <img src="/img/icon.jpg" alt="Biểu tượng app" width="180" height="180">
+      <div>
+        <b>Lịch cho người Việt</b><br>
+        Xem lịch âm hôm nay, đặt nhắc ngày quan trọng theo âm lịch, văn khấn theo từng dịp. Có trên iPhone và Android.
+      </div>
+      <div class="cbtns">
+        <a class="btn" href="https://apps.apple.com/app/id6823255642" target="_blank" rel="noopener">Tải trên App Store</a>
+        <a class="btn gp" href="https://play.google.com/store/apps/details?id=com.lighton.calendar" target="_blank" rel="noopener">Tải trên Google Play</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="fnav">
+      <a href="/lich-nghi-tet-2027.html">Lịch nghỉ Tết 2027</a> ·
+      <a href="/tet-dinh-mui-2027.html">Tết Đinh Mùi 2027</a> ·
+      <a href="/lich-am-2027.html">Lịch âm 2027</a> ·
+      <%= link_to "Lịch âm dương", root_path %> ·
+      <a href="/ve-trang-nay.html">Về trang này</a>
+    </nav>
+    <nav class="fnav">
+      <%= link_to "Hỗ trợ", support_path %> ·
+      <%= link_to "Bảo mật", privacy_path %> ·
+      <%= link_to "Điều khoản", terms_path %>
+    </nav>
+    © Lịch cho người Việt · Lighton
+  </div>
+</footer>
+
+<script src="/lunar-data.js"></script>
+<script>
+  (function () {
+    var d = new Date();
+    var k = d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
+    var v = window.LUNAR && window.LUNAR[k];
+    if (!v) return;
+    var W = ["Chủ nhật", "Thứ Hai", "Thứ Ba", "Thứ Tư", "Thứ Năm", "Thứ Sáu", "Thứ Bảy"];
+    var p = v.split("/");
+    var b = document.getElementById("todaybox");
+    b.style.display = "block";
+    b.innerHTML = "Hôm nay " + W[d.getDay()] + " " + d.getDate() + "/" + (d.getMonth() + 1) + "/" + d.getFullYear() + ": <b>ngày " + p[0] + " tháng " + p[1] + " âm lịch</b> · <a href=\"/lich-am-2027.html\">Xem lịch âm 2027</a>";
+  })();
+</script>
